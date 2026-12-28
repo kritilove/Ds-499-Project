@@ -35,7 +35,7 @@ The Home Monitor on Psychology article emphasizes music’s role in cognition an
 # Looking at the data
 
 ```{r}
-mxmh_survey_results <- read_csv("mxmh_survey_results.csv")
+mxmh_survey_results <- read_csv("../data/mxmh_survey_results.csv")
 ```
 ```{r}
 # Looking at the first few rows
